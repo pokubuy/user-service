@@ -5,6 +5,10 @@ spring:
     int: "deployed"
     prod: "deployed"
 
+  flyway:
+    baseline-on-migrate: true
+    baseline-version: 0
+
 keycloak:
   target-realm-name: pokubuy
   target-client-id: user-service
